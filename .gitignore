@@ -1,0 +1,41 @@
+# Локальные окружения и кэш Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Настройки подключения и ключи
+.env
+.env.*
+*.key
+*.pem
+*.pub
+*.pfx
+*.p12
+ssh/
+
+# Рабочие данные пульта и бортовой программы
+CloverQwen/
+drone-executor/
+photos/
+shot_*.png
+.capture_*.png
+*.log
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.db
+*.db-*
+executor.lock
+launcher.ticket
+
+# Редакторы и операционная система
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
